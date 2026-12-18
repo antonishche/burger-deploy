@@ -2,6 +2,8 @@
 ICPC/
 training/
 *.txt
+*.in
+*.out
 
 # Настройки редактора и системы
 .vscode/
@@ -12,3 +14,4 @@ training/
 *.out
 *.o
 __pycache__/
+*.dSYM
